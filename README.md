@@ -18,14 +18,16 @@
 
 I'm a student working toward becoming an AI/ML software developer. I enjoy turning ideas into practical projects while building strong foundations in Python, problem solving, machine learning, backend development, and secure software design.
 
-## What I'm working on
+## 🚧 What I'm working on
 
-| Area | Current direction |
+| Area | Current focus |
 | --- | --- |
-| AI/ML | Python foundations, data handling, model concepts, and evaluation |
-| Software engineering | APIs, databases, clean structure, testing, and deployment |
-| Security | Phishing awareness and safer application workflows |
-| Problem solving | Daily data structures, algorithms, and clear explanations |
+| 🤖 AI/ML | Python foundations → data handling → first trained models |
+| ⚙️ Software engineering | REST APIs, databases, testing, and clean project structure |
+| 🔐 Security | Phishing awareness and safer application workflows |
+| 🧩 Problem solving | Daily DSA practice with clear written explanations |
+
+> **Right now:** daily DSA practice in Python and exploring my first machine learning models.
 
 ## Selected repositories
 
