@@ -35,7 +35,7 @@ I enjoy turning ideas into practical projects while building strong foundations 
 
 > **Right now:** daily DSA practice in Python and exploring my first machine learning models.
 
-## Learning roadmap
+## 🗺️ Learning roadmap
 
 `Python` → `Data handling` → `Machine learning` → `APIs & databases` → `Deployment` → `Reliable AI products`
 
@@ -84,15 +84,17 @@ The source for this profile: my learning roadmap, engineering notes, and project
 
 [View all repositories →](https://github.com/Anshurawat-tech?tab=repositories)
 
-## Engineering mindset
+## 🧭 Engineering mindset
 
 - Build small, test ideas, and improve through iteration.
 - Prefer readable code, useful documentation, and secure defaults.
 - Learn in public and turn each project into a stronger foundation.
 
-## Let's connect
+## 🤝 Let's connect
 
 I'm open to learning, collaborating on student projects, and building useful software with a thoughtful engineering mindset.
+
+![Open to collaborate](https://img.shields.io/badge/Open%20to%20collaborate-student%20projects-2563eb?style=flat-square) ![Learning in public](https://img.shields.io/badge/Learning-in%20public-0f172a?style=flat-square)
 
 <div align="center">
 
