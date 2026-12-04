@@ -35,19 +35,6 @@ I enjoy turning ideas into practical projects while building strong foundations 
 
 > **Right now:** daily DSA practice in Python and exploring my first machine learning models.
 
-## Selected repositories
-
-### [DSA-PRACTISE](https://github.com/Anshurawat-tech/DSA-PRACTISE)
-Daily Python practice covering data structures, algorithms, bit manipulation, mathematics, and problem-solving explanations.
-
-### [acm1](https://github.com/Anshurawat-tech/acm1)
-A public project repository from my software-building journey and collaborative development work.
-
-### [Profile README](https://github.com/Anshurawat-tech/Anshurawat-tech)
-The source for this profile: my learning roadmap, engineering notes, and projects in progress.
-
-[View all repositories →](https://github.com/Anshurawat-tech?tab=repositories)
-
 ## Learning roadmap
 
 `Python` → `Data handling` → `Machine learning` → `APIs & databases` → `Deployment` → `Reliable AI products`
@@ -78,16 +65,18 @@ Data handling with pandas and NumPy while learning core model concepts and evalu
 
 Daily version control with Git and GitHub.
 
-## GitHub activity
+## Selected repositories
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anshurawat-tech&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=2563EB&text_color=CBD5E1" alt="Anshul's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshurawat-tech&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=CBD5E1" alt="Top languages" height="165" />
-</div>
+### [DSA-PRACTISE](https://github.com/Anshurawat-tech/DSA-PRACTISE)
+Daily Python practice covering data structures, algorithms, bit manipulation, mathematics, and problem-solving explanations.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anshurawat-tech&bg_color=0b1220&color=BAE6FD&line=2563EB&point=38BDF8&area=true&hide_border=true" alt="Animated GitHub contribution activity graph" width="100%" />
-</div>
+### [acm1](https://github.com/Anshurawat-tech/acm1)
+A public project repository from my software-building journey and collaborative development work.
+
+### [Profile README](https://github.com/Anshurawat-tech/Anshurawat-tech)
+The source for this profile: my learning roadmap, engineering notes, and projects in progress.
+
+[View all repositories →](https://github.com/Anshurawat-tech?tab=repositories)
 
 ## Engineering mindset
 
