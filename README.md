@@ -78,6 +78,15 @@ The source for this profile: my learning roadmap, engineering notes, and project
 
 [View all repositories →](https://github.com/Anshurawat-tech?tab=repositories)
 
+## 🐍 Snake trail
+
+*A snake that eats my contribution graph — regenerated daily by a GitHub Action.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anshurawat-tech/Anshurawat-tech/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Anshul's contribution snake trail" src="https://raw.githubusercontent.com/Anshurawat-tech/Anshurawat-tech/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 ## Engineering mindset
 
 - Build small, test ideas, and improve through iteration.
