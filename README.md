@@ -14,11 +14,11 @@
 
 ## Hi, I'm Anshul 👋
 
-<div align="center">
-  <img src="assets/coding.gif" alt="Person with headphones working on a computer" width="180" />
-</div>
+<img align="right" src="assets/coding.gif" alt="Boy with headphones coding at dual monitors" width="200" />
 
-I'm a student working toward becoming an AI/ML software developer. I enjoy turning ideas into practical projects while building strong foundations in Python, problem solving, machine learning, backend development, and secure software design.
+I'm a student working toward becoming an AI/ML software developer.
+
+I enjoy turning ideas into practical projects while building strong foundations in Python, problem solving, machine learning, backend development, and secure software design.
 
 ## 🚧 What I'm working on
 
