@@ -35,7 +35,7 @@ I enjoy turning ideas into practical projects while building strong foundations 
 
 > **Right now:** daily DSA practice in Python and exploring my first machine learning models.
 
-## Learning roadmap
+## 🗺️ Learning roadmap
 
 `Python` → `Data handling` → `Machine learning` → `APIs & databases` → `Deployment` → `Reliable AI products`
 
@@ -71,28 +71,36 @@ Daily version control with Git and GitHub.
 
 <img src="https://raw.githubusercontent.com/Anshurawat-tech/Anshurawat-tech/output/snake-trail-card.svg" alt="Anshul's live contribution snake trail card" width="100%" />
 
-## Selected repositories
+## 📦 Selected repositories
 
 ### [DSA-PRACTISE](https://github.com/Anshurawat-tech/DSA-PRACTISE)
-Daily Python practice covering data structures, algorithms, bit manipulation, mathematics, and problem-solving explanations.
+> Daily practice of data structures and algorithms in Python — every problem comes with a solution and a clear written explanation.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Anshurawat-tech/DSA-PRACTISE?style=flat-square&label=last%20commit&color=2563eb)
 
 ### [acm1](https://github.com/Anshurawat-tech/acm1)
-A public project repository from my software-building journey and collaborative development work.
+> A collaborative project repository from my software-building journey — where I practice shipping code alongside other developers.
+
+![Last commit](https://img.shields.io/github/last-commit/Anshurawat-tech/acm1?style=flat-square&label=last%20commit&color=2563eb)
 
 ### [Profile README](https://github.com/Anshurawat-tech/Anshurawat-tech)
-The source for this profile: my learning roadmap, engineering notes, and projects in progress.
+> The source of this profile: learning roadmap, engineering notes, and the live snake-trail card above are all generated and maintained here.
 
-[View all repositories →](https://github.com/Anshurawat-tech?tab=repositories)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Anshurawat-tech/Anshurawat-tech?style=flat-square&label=last%20commit&color=2563eb)
 
-## Engineering mindset
+[![View all repositories](https://img.shields.io/badge/View%20all%20repositories-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anshurawat-tech?tab=repositories)
+
+## 🧭 Engineering mindset
 
 - Build small, test ideas, and improve through iteration.
 - Prefer readable code, useful documentation, and secure defaults.
 - Learn in public and turn each project into a stronger foundation.
 
-## Let's connect
+## 🤝 Let's connect
 
 I'm open to learning, collaborating on student projects, and building useful software with a thoughtful engineering mindset.
+
+![Open to collaborate](https://img.shields.io/badge/Open%20to%20collaborate-student%20projects-2563eb?style=flat-square) ![Learning in public](https://img.shields.io/badge/Learning-in%20public-0f172a?style=flat-square)
 
 <div align="center">
 
