@@ -14,11 +14,15 @@
 
 ## Hi, I'm Anshul 👋
 
-<img align="right" src="assets/coding.gif" alt="Boy with headphones coding at dual monitors" width="200" />
+<img align="right" src="assets/coding.gif" alt="Boy with headphones coding at dual monitors" width="175" />
 
 I'm a student working toward becoming an AI/ML software developer.
 
 I enjoy turning ideas into practical projects while building strong foundations in Python, problem solving, machine learning, backend development, and secure software design.
+
+**Currently sharpening my problem-solving skills and learning by building small, real projects.**
+
+<br clear="both"/>
 
 ## 🚧 What I'm working on
 
@@ -48,16 +52,31 @@ The source for this profile: my learning roadmap, engineering notes, and project
 
 `Python` → `Data handling` → `Machine learning` → `APIs & databases` → `Deployment` → `Reliable AI products`
 
-## Tech I'm learning
+## 🛠️ Tech I'm learning
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+**💻 Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+
+Python for problem solving and ML work, C for programming fundamentals, and JavaScript for the web.
+
+**🌐 Web & backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+Small full-stack projects: React interfaces, Node.js APIs, and SQLite databases.
+
+**🤖 AI/ML — in progress**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-in%20progress-2563eb?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+Data handling with pandas and NumPy while learning core model concepts and evaluation.
+
+**🧰 Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-in%20progress-2563eb?style=flat-square)
+
+Daily version control with Git and GitHub.
 
 ## GitHub activity
 
