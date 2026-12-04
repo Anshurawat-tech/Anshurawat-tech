@@ -14,6 +14,8 @@
 
 ## Hi, I'm Anshul 👋
 
+<img align="right" src="assets/coding.gif" alt="Person with headphones working on a computer" width="170" />
+
 I'm a student working toward becoming an AI/ML software developer. I enjoy turning ideas into practical projects while building strong foundations in Python, problem solving, machine learning, backend development, and secure software design.
 
 ## What I'm working on
@@ -40,7 +42,7 @@ The source for this profile: my learning roadmap, engineering notes, and project
 
 ## Learning roadmap
 
-\`Python\` → \`Data handling\` → \`Machine learning\` → \`APIs & databases\` → \`Deployment\` → \`Reliable AI products\`
+`Python` → `Data handling` → `Machine learning` → `APIs & databases` → `Deployment` → `Reliable AI products`
 
 ## Tech I'm learning
 
