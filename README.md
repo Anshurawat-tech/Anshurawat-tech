@@ -69,9 +69,14 @@ Daily version control with Git and GitHub.
 
 *My live status — a skull runs through my contribution graph, regenerated daily.*
 
-<img src="https://raw.githubusercontent.com/Anshurawat-tech/Anshurawat-tech/output/snake-trail-card.svg" alt="Anshul's live contribution snake trail card" width="100%" />
+<img src="https://raw.githubusercontent.com/Anshurawat-tech/Anshurawat-tech/main/dist/snake-trail-card.svg" alt="Anshul's live contribution snake trail card" width="100%" />
 
 ## 📦 Selected repositories
+
+### [PhisGuard](https://github.com/Anshurawat-tech/phisguard)
+> AI-powered phishing detection and email security scanner — analyzes email samples, URLs, and sender reputation to flag phishing attempts before they reach your inbox.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Anshurawat-tech/phisguard?style=flat-square&label=last%20commit&color=2563eb)
 
 ### [DSA-PRACTISE](https://github.com/Anshurawat-tech/DSA-PRACTISE)
 > Daily practice of data structures and algorithms in Python — every problem comes with a solution and a clear written explanation.
